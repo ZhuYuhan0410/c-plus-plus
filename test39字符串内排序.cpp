@@ -4,7 +4,7 @@
 using namespace std;
 int main()
 {
-    const char *strs[5] = {"apple", "Banana", "cherry", "date", "Elderberry"};
+    char *strs[5] = {"apple", "Banana", "cherry", "date", "Elderberry"};
     for(int i = 0; i < 4;i++)
     {
         for(int j = i + 1;j < 5;j++)
