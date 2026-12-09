@@ -4,14 +4,14 @@
 using namespace std;
 int main()
 {
-    char *strs[5] = {"apple", "Banana", "cherry", "date", "Elderberry"};
+    const char *strs[5] = {"apple", "Banana", "cherry", "date", "Elderberry"};
     for(int i = 0; i < 4;i++)
     {
         for(int j = i + 1;j < 5;j++)
         {
             if(strcmp(strs[i],strs[j]) < 0)
             {
-                char *temp = strs[i];
+                const char *temp = strs[i];
                 strs[i] = strs[j];
                 strs[j] = temp;
             }
